@@ -8,14 +8,6 @@ A tech mod that has Various ways to generate, store and transmit Forge Energy, f
 
 [Modrinth](https://modrinth.com/mod/powah)
 
-## Agent skills for Powah development
-
-In Jeremy's Minecraft workspace, start from the assigned Powah branch and use its Gradle wrapper and CI checks. Install the shared skills through the [Minecraft workspace setup](https://github.com/jeremyepling/minecraft-workspace/blob/main/README.md).
-
-- Use [minecraft-upstream-contribution](https://github.com/jeremyepling/minecraft-workspace/blob/main/workspace/skills/minecraft-upstream-contribution/SKILL.md) for focused upstream fixes and reviews. Check the branch's build and formatting tasks and verify the intended upstream base.
-- Use [minecraft-item-custody](https://github.com/jeremyepling/minecraft-workspace/blob/main/workspace/skills/minecraft-item-custody/SKILL.md) for Energizing Orb recipes, interrupted batches, or other changes that consume or return items.
-- Use [minecraft-mod-compatibility](https://github.com/jeremyepling/minecraft-workspace/blob/main/workspace/skills/minecraft-mod-compatibility/SKILL.md) for cables, energy transfer, and other interactions with a specific provider or machine. Use [minecraft-mod-playtest](https://github.com/jeremyepling/minecraft-workspace/blob/main/workspace/skills/minecraft-mod-playtest/SKILL.md) for a focused gameplay check.
-
 ## Contact Us
 
 [Please join the AE2 Discord for support, in the `#powah` channel.](https://discord.gg/Zd6t9ka7ne)
